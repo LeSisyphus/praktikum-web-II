@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="TEDxULM front end illustration">
+  <rect width="900" height="560" rx="48" fill="#f8fafc"/>
+  <circle cx="740" cy="135" r="110" fill="#ef4444" opacity="0.18"/>
+  <circle cx="170" cy="440" r="120" fill="#111827" opacity="0.10"/>
+  <rect x="180" y="120" width="540" height="320" rx="30" fill="#111827"/>
+  <rect x="220" y="165" width="460" height="230" rx="18" fill="#ffffff"/>
+  <rect x="250" y="200" width="190" height="24" rx="12" fill="#ef4444"/>
+  <rect x="250" y="248" width="350" height="16" rx="8" fill="#cbd5e1"/>
+  <rect x="250" y="282" width="290" height="16" rx="8" fill="#cbd5e1"/>
+  <rect x="250" y="334" width="130" height="42" rx="21" fill="#111827"/>
+  <text x="450" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#ef4444">TEDxULM</text>
+</svg>

@@ -1,0 +1,393 @@
+:root {
+    --primary: #7c3aed;
+    --primary-dark: #5b21b6;
+    --secondary: #f59e0b;
+    --dark: #111827;
+    --muted: #6b7280;
+    --soft: #f7f3ff;
+    --white: #ffffff;
+    --border: #e5e7eb;
+    --shadow: 0 20px 50px rgba(17, 24, 39, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, "Segoe UI", sans-serif;
+    color: var(--dark);
+    background: #fbfbff;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: min(1120px, calc(100% - 32px));
+    margin-inline: auto;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-wrapper {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    font-weight: 800;
+    font-size: 1.35rem;
+    color: var(--primary);
+    letter-spacing: -0.04em;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-link {
+    padding: 10px 16px;
+    border-radius: 999px;
+    color: var(--muted);
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-dark);
+    background: var(--soft);
+}
+
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    padding: 96px 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.hero-content h1,
+.page-header h1 {
+    margin-top: 18px;
+    font-size: clamp(2.4rem, 5vw, 4.7rem);
+    line-height: 1.05;
+    letter-spacing: -0.07em;
+}
+
+.hero-content p,
+.page-header p,
+.section-heading p {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 1.05rem;
+    max-width: 680px;
+}
+
+.identity-box {
+    margin-top: 32px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.identity-box div,
+.info-card,
+.detail-card,
+.profile-card,
+.experience-card,
+.detail-image-card,
+.detail-content-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+}
+
+.identity-box div {
+    padding: 20px;
+}
+
+.identity-box strong,
+.biodata-list strong,
+.detail-meta strong {
+    display: block;
+    margin-top: 4px;
+    font-size: 1.05rem;
+}
+
+.hero-actions {
+    margin-top: 34px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-weight: 800;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: var(--white);
+    color: var(--dark);
+    border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+    border-color: var(--primary);
+    color: var(--primary-dark);
+}
+
+.hero-card {
+    padding: 26px;
+    border-radius: 34px;
+    background: rgba(255, 255, 255, 0.74);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.hero-card img,
+.profile-card img {
+    width: 220px;
+    margin: 0 auto 20px;
+    border-radius: 24px;
+}
+
+.hero-card h2,
+.profile-card h2 {
+    font-size: 1.35rem;
+    letter-spacing: -0.03em;
+}
+
+.hero-card p,
+.profile-card p {
+    color: var(--muted);
+}
+
+.section {
+    padding: 82px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 38px;
+}
+
+.section-heading.left {
+    text-align: left;
+    margin-left: 0;
+}
+
+.section-heading h2,
+.detail-card h2,
+.detail-content-card h2 {
+    margin-top: 14px;
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+    line-height: 1.15;
+    letter-spacing: -0.05em;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.info-card {
+    padding: 28px;
+}
+
+.info-card h3,
+.experience-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.info-card p,
+.experience-card p,
+.detail-content-card p {
+    color: var(--muted);
+}
+
+.page-header {
+    padding: 72px 0 60px;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-grid,
+.detail-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.profile-card {
+    padding: 28px;
+    text-align: center;
+    position: sticky;
+    top: 100px;
+}
+
+.profile-detail {
+    display: grid;
+    gap: 22px;
+}
+
+.detail-card,
+.detail-content-card {
+    padding: 28px;
+}
+
+.biodata-list {
+    margin-top: 20px;
+    display: grid;
+    gap: 14px;
+}
+
+.biodata-list div,
+.detail-meta {
+    padding: 18px;
+    border-radius: 20px;
+    background: #fafafa;
+    border: 1px solid var(--border);
+}
+
+.two-column-card {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.tag-list {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag-list span {
+    padding: 9px 12px;
+    border-radius: 999px;
+    background: var(--soft);
+    color: var(--primary-dark);
+    font-weight: 800;
+    font-size: 0.9rem;
+}
+
+.experience-section {
+    background: #ffffff;
+}
+
+.experience-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.experience-card {
+    overflow: hidden;
+    transition: 0.2s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+}
+
+.experience-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    background: var(--soft);
+}
+
+.experience-body {
+    padding: 20px;
+}
+
+.experience-body span {
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 0.84rem;
+}
+
+.experience-body a {
+    display: inline-flex;
+    margin-top: 16px;
+    color: var(--primary-dark);
+    font-weight: 900;
+}
+
+.back-link {
+    display: inline-flex;
+    margin-bottom: 18px;
+    color: var(--primary-dark);
+    font-weight: 900;
+}
+
+.detail-image-card {
+    overflow: hidden;
+}
+
+.detail-image-card img {
+    width: 100%;
+    min-height: 420px;
+    object-fit: cover;
+}
+
+.detail-content-card h2:not(:first-child) {
+    margin-top: 30px;
+}
+
+.detail-meta {
+    margin-top: 18px;
+}

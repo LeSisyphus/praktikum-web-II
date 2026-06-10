@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="IT Fest Art Exhibition illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="52%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="48%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="560" rx="48" fill="url(#bg)"/>
+  <circle cx="760" cy="100" r="84" fill="#60a5fa" opacity="0.24"/>
+  <circle cx="140" cy="430" r="110" fill="#f59e0b" opacity="0.18"/>
+
+  <!-- gallery wall -->
+  <rect x="112" y="96" width="676" height="316" rx="32" fill="#ffffff" opacity="0.9"/>
+  <rect x="148" y="128" width="170" height="154" rx="18" fill="#111827" opacity="0.88"/>
+  <rect x="166" y="146" width="134" height="118" rx="12" fill="url(#art)"/>
+  <circle cx="205" cy="184" r="18" fill="#fef3c7" opacity="0.95"/>
+  <path d="M170 248l48-44 34 30 28-22 26 36z" fill="#ecfeff" opacity="0.92"/>
+
+  <rect x="365" y="116" width="170" height="196" rx="20" fill="#1f2937"/>
+  <rect x="385" y="136" width="130" height="156" rx="14" fill="#f8fafc"/>
+  <path d="M405 254c34-82 74-98 92-44 8 23 10 45 10 45z" fill="#fb7185" opacity="0.9"/>
+  <path d="M404 252c20-34 53-43 95-4" fill="none" stroke="#7c3aed" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="450" cy="183" r="24" fill="#facc15" opacity="0.92"/>
+
+  <rect x="582" y="128" width="170" height="154" rx="18" fill="#111827" opacity="0.88"/>
+  <rect x="600" y="146" width="134" height="118" rx="12" fill="#fff7ed"/>
+  <path d="M620 232c26-36 45-34 66 0s36 34 52 6" fill="none" stroke="#2563eb" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="654" cy="184" r="18" fill="#fb923c"/>
+  <path d="M695 180l24 42h-48z" fill="#22c55e" opacity="0.82"/>
+
+  <!-- floor and visitors -->
+  <path d="M126 412h648v42H126z" fill="#0f172a" opacity="0.9"/>
+  <circle cx="332" cy="368" r="22" fill="#111827"/>
+  <path d="M310 396c8-34 36-34 44 0l10 58h-64z" fill="#2563eb"/>
+  <circle cx="565" cy="370" r="20" fill="#111827"/>
+  <path d="M543 397c10-32 35-32 45 0l12 57h-68z" fill="#f97316"/>
+
+  <text x="450" y="492" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#1e293b">IT Fest</text>
+  <text x="450" y="530" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#7c2d12">Art Exhibition</text>
+</svg>
